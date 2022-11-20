@@ -10,7 +10,7 @@ To simplify usage, I have provided a Gitpod image so you don't need to have LaTe
 
 Because this is a template, you will need to change a few values in `envelopes.tex`:
 - Note that in LaTeX, two backslashes (`\\`) represent a newline. You will use that as a line separator for addresses.
-- I'm assuming you want to print A7 envelopes (7.25"x5.25"). If you need a different envelope size, you will need to change both references to page size. Just look for each instance of "7.25" and "5.25".
+- I'm assuming you want to print A7 envelopes (7.25"x5.25"). If you need a different envelope size, you will need to change the `\envelopeheight` and `\envelopewidth` variables at the top of the file.
 - You will need to put your address into the line beginning `\renewcommand*{\fromaddress}`.
 - Scroll down to the bottom. You will see where the document begins (`\begin{document}`). Within the document, there are multiple lines that start with `\mlabel`. Each of these lines represent one envelope. The `\mlabel` command requires two arguments. In LaTeX, arguments are supplied within brackets. The first argument is the return address. The second argument is the name and address of the person you want to send something to. Create as many `\mlabel` entries as you need, following the examples provided.
 
